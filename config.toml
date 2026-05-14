@@ -1,0 +1,5 @@
+[launch]
+"com.mitchellh.ghostty" = "ghostty -e tmux"
+"brave-browser" = "brave"
+"twitch" = "gtk-launch twitch"
+"discord" = "discord"
